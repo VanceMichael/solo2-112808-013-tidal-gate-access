@@ -1,0 +1,16 @@
+[
+  {
+    "id": "C1",
+    "group": "GROW-A",
+    "meter_note": "U1",
+    "amount": 46,
+    "claimed_at": "2026-12-09T10:30:00+08:00"
+  },
+  {
+    "id": "C2",
+    "group": "GROW-B",
+    "meter_note": "U1",
+    "amount": 28,
+    "claimed_at": "2026-12-09T10:31:00+08:00"
+  }
+]

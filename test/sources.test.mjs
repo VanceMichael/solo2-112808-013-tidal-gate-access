@@ -67,74 +67,95 @@ const references = [
     "downstream"
   ],
   [
-    "works",
+    "water_windows",
+    "gate",
+    "",
+    "links",
+    "gate"
+  ],
+  [
+    "water_windows",
     "tide",
     "",
     "tides",
     "id"
   ],
   [
-    "works",
-    "gate",
+    "swaps",
+    "owner_from",
     "",
-    "links",
-    "gate"
+    "holdings",
+    "group"
   ],
   [
-    "gate_notices",
-    "work",
+    "swaps",
+    "owner_to",
     "",
-    "works",
+    "holdings",
+    "group"
+  ],
+  [
+    "swaps",
+    "source_tide",
+    "",
+    "tides",
     "id"
   ],
   [
-    "gate_notices",
-    "gate",
+    "swaps",
+    "target_tide",
     "",
-    "links",
-    "gate"
+    "tides",
+    "id"
   ],
   [
-    "drawings",
+    "quota_order",
     "tide",
     "",
     "tides",
     "id"
   ],
   [
-    "drawings",
-    "gate",
+    "quota_order",
+    "group",
+    "",
+    "holdings",
+    "group"
+  ],
+  [
+    "meter_notes",
+    "scope",
     "",
     "links",
     "gate"
   ],
   [
-    "route_permissions",
-    "gate",
-    "",
-    "links",
-    "gate"
-  ],
-  [
-    "route_permissions",
+    "meter_notes",
     "tide",
     "",
     "tides",
     "id"
   ],
   [
-    "work_handover",
-    "work",
+    "claim_lines",
+    "meter_note",
     "",
-    "works",
+    "meter_notes",
     "id"
   ],
   [
-    "work_handover",
-    "gate",
+    "claim_lines",
+    "group",
     "",
-    "links",
-    "gate"
+    "holdings",
+    "group"
+  ],
+  [
+    "payment_terms",
+    "swap",
+    "",
+    "swaps",
+    "swap"
   ]
 ];
 
@@ -153,5 +174,5 @@ test('来源中用于关联的记录编号可定位', () => {
 });
 
 test('原始材料保留相关记录的关联或时点', () => {
-  assert.ok(Date.parse(samples.drawings.find((row) => row.id === 'U1').received_at) > Date.parse(samples.gate_notices.find((row) => row.id === 'Q2').notice_at));
+  assert.ok(Date.parse(samples.meter_notes.find((row) => row.id === 'U2').received_at) > Date.parse(samples.payment_terms.find((row) => row.id === 'P1').first_paid_at));
 });

@@ -4,20 +4,35 @@
     "group": "GROW-A",
     "pond": "POND-A",
     "tide": "W1",
-    "reserve": 50
+    "reserve": 65,
+    "protected_volume": 30,
+    "potential_common": 10
   },
   {
     "id": "H2",
     "group": "GROW-B",
     "pond": "POND-B",
     "tide": "W1",
-    "reserve": 55
+    "reserve": 50,
+    "protected_volume": 20,
+    "potential_common": 8
   },
   {
     "id": "H3",
     "group": "GROW-A",
     "pond": "POND-A",
     "tide": "W2",
-    "reserve": 66
+    "reserve": 55,
+    "protected_volume": 25,
+    "potential_common": 5
+  },
+  {
+    "id": "H4",
+    "group": "GROW-B",
+    "pond": "POND-B",
+    "tide": "W2",
+    "reserve": 48,
+    "protected_volume": 22,
+    "potential_common": 8
   }
 ]

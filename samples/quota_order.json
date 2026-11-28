@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Q1",
+    "tide": "W1",
+    "group": "GROW-A",
+    "rank": 1
+  },
+  {
+    "id": "Q2",
+    "tide": "W1",
+    "group": "GROW-B",
+    "rank": 2
+  },
+  {
+    "id": "Q3",
+    "tide": "W2",
+    "group": "GROW-B",
+    "rank": 1
+  },
+  {
+    "id": "Q4",
+    "tide": "W2",
+    "group": "GROW-A",
+    "rank": 2
+  }
+]

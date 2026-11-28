@@ -2,9 +2,10 @@
   "links",
   "tides",
   "holdings",
-  "works",
-  "gate_notices",
-  "drawings",
-  "route_permissions",
-  "work_handover"
+  "water_windows",
+  "swaps",
+  "quota_order",
+  "meter_notes",
+  "claim_lines",
+  "payment_terms"
 ]

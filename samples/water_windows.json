@@ -1,0 +1,23 @@
+[
+  {
+    "id": "K1",
+    "gate": "G1",
+    "tide": "W1",
+    "capacity_now": 73,
+    "published_at": "2026-12-09T05:40:00+08:00"
+  },
+  {
+    "id": "K2",
+    "gate": "G3",
+    "tide": "W1",
+    "capacity_now": 28,
+    "published_at": "2026-12-09T06:50:00+08:00"
+  },
+  {
+    "id": "K3",
+    "gate": "G4",
+    "tide": "W1",
+    "capacity_now": 0,
+    "published_at": "2026-12-09T06:50:00+08:00"
+  }
+]

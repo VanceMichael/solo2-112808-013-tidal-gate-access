@@ -4,14 +4,14 @@
     "upstream": "BAY",
     "downstream": "BRANCH-E",
     "gate": "G1",
-    "capacity": 120
+    "capacity": 100
   },
   {
     "id": "D2",
     "upstream": "BRANCH-E",
     "downstream": "POND-A",
     "gate": "G2",
-    "capacity": 85
+    "capacity": 70
   },
   {
     "id": "D3",

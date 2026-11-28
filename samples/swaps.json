@@ -1,0 +1,22 @@
+[
+  {
+    "id": "S1",
+    "swap": "P17",
+    "owner_from": "GROW-A",
+    "owner_to": "GROW-B",
+    "source_tide": "W1",
+    "target_tide": "W2",
+    "requested_m3": 17,
+    "accepted_at": "2026-12-09T05:20:00+08:00"
+  },
+  {
+    "id": "S2",
+    "swap": "P17",
+    "owner_from": "GROW-B",
+    "owner_to": "GROW-A",
+    "source_tide": "W2",
+    "target_tide": "W1",
+    "requested_m3": 18,
+    "accepted_at": "2026-12-09T05:25:00+08:00"
+  }
+]
