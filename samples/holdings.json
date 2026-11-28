@@ -1,0 +1,23 @@
+[
+  {
+    "id": "H1",
+    "group": "GROW-A",
+    "pond": "POND-A",
+    "tide": "W1",
+    "reserve": 50
+  },
+  {
+    "id": "H2",
+    "group": "GROW-B",
+    "pond": "POND-B",
+    "tide": "W1",
+    "reserve": 55
+  },
+  {
+    "id": "H3",
+    "group": "GROW-A",
+    "pond": "POND-A",
+    "tide": "W2",
+    "reserve": 66
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Z1",
+    "group": "GROW-A",
+    "gate": "G2",
+    "tide": "W1"
+  },
+  {
+    "id": "Z2",
+    "group": "GROW-B",
+    "gate": "G3",
+    "tide": "W1"
+  },
+  {
+    "id": "Z3",
+    "group": "GROW-B",
+    "gate": "G4",
+    "tide": "W1"
+  },
+  {
+    "id": "Z4",
+    "group": "GROW-A",
+    "gate": "G2",
+    "tide": "W2"
+  }
+]

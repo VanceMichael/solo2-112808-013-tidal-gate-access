@@ -1,0 +1,30 @@
+[
+  {
+    "id": "D1",
+    "upstream": "BAY",
+    "downstream": "BRANCH-E",
+    "gate": "G1",
+    "capacity": 120
+  },
+  {
+    "id": "D2",
+    "upstream": "BRANCH-E",
+    "downstream": "POND-A",
+    "gate": "G2",
+    "capacity": 85
+  },
+  {
+    "id": "D3",
+    "upstream": "BRANCH-E",
+    "downstream": "POND-B",
+    "gate": "G3",
+    "capacity": 65
+  },
+  {
+    "id": "D4",
+    "upstream": "BAY",
+    "downstream": "POND-B",
+    "gate": "G4",
+    "capacity": 45
+  }
+]
