@@ -209,6 +209,13 @@ test('来源中用于关联的记录编号可定位', () => {
 });
 
 test('原始资料可按业务编号和时点交叉核对', () => {
+  const notices = samples.water_windows.filter(({ tide, gate }) => tide === 'W1' && gate === 'G3');
+  assert.equal(notices.length, 2);
+  assert.notEqual(notices[0].capacity_now, notices[1].capacity_now);
+  const measuredRoutes = samples.route_permissions.filter(({ tide }) => tide === 'W2');
+  assert.ok(measuredRoutes.every(({ gate, tide }) => samples.water_windows.some(
+    (notice) => notice.gate === gate && notice.tide === tide
+  )));
   assert.ok(Date.parse(samples.meter_notes.find((row) => row.id === 'U2').received_at) > Date.parse(samples.payment_terms.find((row) => row.id === 'P1').first_paid_at));
   const [entry] = samples.settled_adjustments;
   const swap = samples.swaps.filter(({ swap }) => swap === entry.swap);

@@ -7,6 +7,27 @@
     "published_at": "2026-12-09T05:40:00+08:00"
   },
   {
+    "id": "K4",
+    "gate": "G2",
+    "tide": "W1",
+    "capacity_now": 65,
+    "published_at": "2026-12-09T05:40:00+08:00"
+  },
+  {
+    "id": "K5",
+    "gate": "G3",
+    "tide": "W1",
+    "capacity_now": 48,
+    "published_at": "2026-12-09T05:40:00+08:00"
+  },
+  {
+    "id": "K6",
+    "gate": "G4",
+    "tide": "W1",
+    "capacity_now": 42,
+    "published_at": "2026-12-09T05:40:00+08:00"
+  },
+  {
     "id": "K2",
     "gate": "G3",
     "tide": "W1",
@@ -19,5 +40,33 @@
     "tide": "W1",
     "capacity_now": 0,
     "published_at": "2026-12-09T06:50:00+08:00"
+  },
+  {
+    "id": "K7",
+    "gate": "G1",
+    "tide": "W2",
+    "capacity_now": 92,
+    "published_at": "2026-12-09T13:40:00+08:00"
+  },
+  {
+    "id": "K8",
+    "gate": "G2",
+    "tide": "W2",
+    "capacity_now": 62,
+    "published_at": "2026-12-09T13:40:00+08:00"
+  },
+  {
+    "id": "K9",
+    "gate": "G3",
+    "tide": "W2",
+    "capacity_now": 52,
+    "published_at": "2026-12-09T13:40:00+08:00"
+  },
+  {
+    "id": "K10",
+    "gate": "G4",
+    "tide": "W2",
+    "capacity_now": 0,
+    "published_at": "2026-12-09T13:40:00+08:00"
   }
 ]
