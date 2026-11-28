@@ -212,6 +212,9 @@ test('原始资料可按业务编号和时点交叉核对', () => {
   const notices = samples.water_windows.filter(({ tide, gate }) => tide === 'W1' && gate === 'G3');
   assert.equal(notices.length, 2);
   assert.notEqual(notices[0].capacity_now, notices[1].capacity_now);
+  const firstAgreement = samples.swaps.find(({ id }) => id === 'S1').accepted_at;
+  assert.ok(notices[0].published_at < firstAgreement && firstAgreement < notices[1].published_at);
+  assert.ok(samples.water_windows.filter(({ tide }) => tide === 'W2').every(({ published_at }) => published_at < firstAgreement));
   const measuredRoutes = samples.route_permissions.filter(({ tide }) => tide === 'W2');
   assert.ok(measuredRoutes.every(({ gate, tide }) => samples.water_windows.some(
     (notice) => notice.gate === gate && notice.tide === tide
