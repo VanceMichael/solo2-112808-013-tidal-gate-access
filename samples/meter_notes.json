@@ -28,5 +28,25 @@
     "measured": 39,
     "occurred_at": "2026-12-09T08:58:00+08:00",
     "received_at": "2026-12-09T09:20:00+08:00"
+  },
+  {
+    "id": "U4",
+    "meter_type": "main",
+    "scope": "G1",
+    "group": null,
+    "tide": "W2",
+    "measured": 63,
+    "occurred_at": "2026-12-09T16:45:00+08:00",
+    "received_at": "2026-12-09T16:53:00+08:00"
+  },
+  {
+    "id": "U5",
+    "meter_type": "branch",
+    "scope": "G2",
+    "group": "GROW-A",
+    "tide": "W2",
+    "measured": 43,
+    "occurred_at": "2026-12-09T16:46:00+08:00",
+    "received_at": "2026-12-09T16:55:00+08:00"
   }
 ]

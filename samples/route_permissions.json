@@ -2,25 +2,36 @@
   {
     "id": "Z1",
     "group": "GROW-A",
-    "gate": "G2",
-    "tide": "W1"
+    "pond": "POND-A",
+    "tide": "W1",
+    "gate": "G2"
   },
   {
     "id": "Z2",
     "group": "GROW-B",
-    "gate": "G3",
-    "tide": "W1"
+    "pond": "POND-B",
+    "tide": "W1",
+    "gate": "G3"
   },
   {
     "id": "Z3",
     "group": "GROW-B",
-    "gate": "G4",
-    "tide": "W1"
+    "pond": "POND-B",
+    "tide": "W1",
+    "gate": "G4"
   },
   {
     "id": "Z4",
     "group": "GROW-A",
-    "gate": "G2",
-    "tide": "W2"
+    "pond": "POND-A",
+    "tide": "W2",
+    "gate": "G2"
+  },
+  {
+    "id": "Z5",
+    "group": "GROW-B",
+    "pond": "POND-B",
+    "tide": "W2",
+    "gate": "G3"
   }
 ]

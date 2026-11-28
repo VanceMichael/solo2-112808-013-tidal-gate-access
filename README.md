@@ -29,3 +29,12 @@ meter_notes 有主表和分表，scope 表示被覆盖的物理口，group 在�
 - `meter_notes` 包含 `id`、`meter_type`、`scope`、`group`、`tide`、`measured`、`occurred_at`、`received_at`。
 - `claim_lines` 包含 `id`、`group`、`meter_note`、`amount`、`claimed_at`。
 - `payment_terms` 包含 `id`、`swap`、`shortfall_rate_cents`、`first_paid_at`。
+
+`route_permissions` 值守给出机构、池区、潮次及可接入的末段水门。末段以前仍要以实际连通关系为准。
+
+`common_pledges` 已经签给共益池的量；未签的共益最高可承诺量另见 holdings.potential_common。
+
+`settled_adjustments` 由合作社提交实际补款凭据，cents 是已付金额，water_tide 是差额所属潮次，不用它的入账时间指定潮次。
+- `route_permissions` 包含 `id`、`group`、`pond`、`tide`、`gate`。
+- `common_pledges` 包含 `id`、`holding`、`pool`、`volume`、`pledged_at`。
+- `settled_adjustments` 包含 `id`、`swap`、`water_tide`、`payer`、`payee`、`cents`、`paid_at`。

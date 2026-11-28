@@ -7,5 +7,8 @@
   "quota_order",
   "meter_notes",
   "claim_lines",
-  "payment_terms"
+  "payment_terms",
+  "route_permissions",
+  "common_pledges",
+  "settled_adjustments"
 ]

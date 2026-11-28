@@ -1,0 +1,16 @@
+[
+  {
+    "id": "CP1",
+    "holding": "H1",
+    "pool": "POOL-E",
+    "volume": 8,
+    "pledged_at": "2026-12-09T05:10:00+08:00"
+  },
+  {
+    "id": "CP2",
+    "holding": "H3",
+    "pool": "POOL-E",
+    "volume": 5,
+    "pledged_at": "2026-12-09T05:11:00+08:00"
+  }
+]

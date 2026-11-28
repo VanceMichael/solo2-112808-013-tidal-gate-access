@@ -156,6 +156,41 @@ const references = [
     "",
     "swaps",
     "swap"
+  ],
+  [
+    "route_permissions",
+    "gate",
+    "",
+    "links",
+    "gate"
+  ],
+  [
+    "route_permissions",
+    "tide",
+    "",
+    "tides",
+    "id"
+  ],
+  [
+    "common_pledges",
+    "holding",
+    "",
+    "holdings",
+    "id"
+  ],
+  [
+    "settled_adjustments",
+    "swap",
+    "",
+    "swaps",
+    "swap"
+  ],
+  [
+    "settled_adjustments",
+    "water_tide",
+    "",
+    "tides",
+    "id"
   ]
 ];
 
@@ -173,6 +208,12 @@ test('来源中用于关联的记录编号可定位', () => {
   }
 });
 
-test('原始材料保留相关记录的关联或时点', () => {
+test('原始资料可按业务编号和时点交叉核对', () => {
   assert.ok(Date.parse(samples.meter_notes.find((row) => row.id === 'U2').received_at) > Date.parse(samples.payment_terms.find((row) => row.id === 'P1').first_paid_at));
+  const [entry] = samples.settled_adjustments;
+  const swap = samples.swaps.filter(({ swap }) => swap === entry.swap);
+  assert.equal(new Set(swap.map(({ source_tide }) => source_tide)).size, 2);
+  assert.ok(samples.meter_notes.some(({ tide }) => tide === swap[1].source_tide));
+  assert.ok(samples.meter_notes.find(({ id }) => id === 'U2').received_at > entry.paid_at);
+  assert.ok(samples.common_pledges.every(({ holding, volume }) => samples.holdings.some(({ id, potential_common }) => id === holding && potential_common >= volume)));
 });
